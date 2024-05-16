@@ -8,8 +8,8 @@
   1. O operador deve estar autenticado no sistema.
 - **Pós-Condições:** 
   - O novo cliente é cadastrado no sistema.
-- **Ponto de Inclusão:** Não há
-- **Ponto de Extensão:** Não há
+- **Ponto de Inclusão:** UC003 - Efetuar Login
+- **Ponto de Extensão:** UC001 - Efetuar Venda 
 
 #### Fluxo Principal
 
