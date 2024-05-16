@@ -76,6 +76,3 @@
 - **(1,1)**: Relacionamento de um para um obrigatório
 - **(1,N)**: Relacionamento de um para muitos
 - **(0,N)**: Relacionamento de zero para muitos
-
-## Diagrama ER Simplificado
-
