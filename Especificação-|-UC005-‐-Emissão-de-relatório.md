@@ -1,14 +1,14 @@
 ### Caso de Uso: Emissão de Relatórios
 
 - **Identificador:** UC005
-- **Atores:** Administrador
+- **Atores:** Administrador, Operador
 - **Sumário:** Este caso de uso descreve o processo de geração de relatórios administrativos e financeiros no sistema.
 - **Complexidade:** Média
 - **Pré-Condições:** 
   1. O administrador deve estar autenticado no sistema.
 - **Pós-Condições:** 
   - O relatório é gerado e exibido para o administrador.
-- **Ponto de Inclusão:** Não há
+- **Ponto de Inclusão:** UC004 - Efetuar Autenticação
 - **Ponto de Extensão:** Não há
 
 #### Fluxo Principal
