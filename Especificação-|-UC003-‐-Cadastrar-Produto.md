@@ -8,8 +8,8 @@
   1. O operador deve estar autenticado no sistema.
 - **Pós-Condições:** 
   - O novo produto é cadastrado no sistema.
-- **Ponto de Inclusão:** Não há
-- **Ponto de Extensão:** Não há
+- **Ponto de Inclusão:** UC004 - Efetuar Autenticação
+- **Ponto de Extensão:** UC001 - Efetuar Venda
 
 #### Fluxo Principal
 
