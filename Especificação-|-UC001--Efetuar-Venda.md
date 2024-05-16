@@ -7,7 +7,7 @@
 | Complexidade | Média |
 | Pré-Condições | O operador e clientes devem estar no sistema, o produto deve estar no sistema |
 | Pós-Condições | O produto é removido do estoque e a venda é registrada no sistema | 
-| Ponto de Inclusão | Não há |
+| Ponto de Inclusão | UC002 - Cadastrar Cliente |
 | Ponto de Extensão | Não há |
 
 #### Fluxo Principal
