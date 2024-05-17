@@ -25,7 +25,13 @@ Testar o processo de autenticação do operador no sistema.
 |-----|---------------------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------|
 | 3a  | **Credenciais Inválidas**       | **Dado**: O sistema recebe as credenciais do operador. <br> **Quando**: O sistema verifica que as credenciais são inválidas. <br> **Então**: Uma mensagem de erro é exibida ao operador. | Nome de Usuário: "operador1", Senha: "senha456" | Uma mensagem de erro é exibida informando que as credenciais são inválidas.          |
 | 3b  | **Tentar Novamente**            | **Dado**: O operador visualiza a mensagem de erro. <br> **Quando**: O operador decide tentar novamente. <br> **Então**: O operador retorna ao passo 2. | -                                              | O operador retorna à página de login para inserir suas credenciais novamente.         |
+| 3c  | **Terceira Tentativa**         | **Dado**: O operador insere novamente credenciais inválidas. <br> **Quando**: O operador clica no botão "Entrar". <br> **Então**: O sistema conta a terceira tentativa de login inválida. | Nome de Usuário: "operador1", Senha: "senha789" | O sistema conta a terceira tentativa inválida de login.                              |
 
+### Fluxo Alternativo - Bloqueio do Usuário
+
+| Nº  | Passo                           | Descrição                                                                                                 | Dados de Teste                                 | Resultado Esperado                                                                   |
+|-----|---------------------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------|
+| 3d  | **Terceira Tentativa Inválida** | **Dado**: O sistema conta a terceira tentativa de login inválida. <br> **Quando**: O operador insere novamente credenciais inválidas. <br> **Então**: O sistema bloqueia o usuário e exibe uma mensagem. | Nome de Usuário: "operador1", Senha: "senha789" | O sistema bloqueia o usuário e exibe uma mensagem informando sobre o bloqueio.       |
 ### Fluxo Alternativo - Cancelamento do Login
 
 | Nº  | Passo                           | Descrição                                                                                                 | Dados de Teste                                 | Resultado Esperado                                                                   |
