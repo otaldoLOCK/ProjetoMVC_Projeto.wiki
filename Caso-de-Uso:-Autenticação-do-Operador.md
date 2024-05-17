@@ -33,3 +33,4 @@ Testar o processo de autenticação do operador no sistema.
 | 2a  | **Cancelamento do Login**       | **Dado**: O operador está na página de login. <br> **Quando**: O operador decide cancelar o login. <br> **Então**: O operador é redirecionado para a tela inicial do sistema sem autenticação. | -                                              | O operador é redirecionado para a tela inicial do sistema sem autenticação.          |
 
 ---
+![Diagrama de Fluxo Principal](https://github.com/otaldoLOCK/ProjetoMVC_Projeto/blob/main/diagramas/C%20ASO_DE_TESTE_AUTENTICA%C3%87%C3%83O.png)
