@@ -1,6 +1,6 @@
 ---
 
-# Caso de Uso: Realização de Venda
+# Caso de Teste: Realização de Venda
 
 ## Objetivo
 Testar o fluxo completo de uma venda, desde a autenticação do operador até a finalização da venda e geração do troco.
