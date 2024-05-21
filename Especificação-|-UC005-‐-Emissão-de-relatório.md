@@ -1,7 +1,7 @@
 # Caso de Uso: Emissão de Relatório
 
 ## Identificação
-**ID:** UC02<br>
+**ID:** UC005<br>
 **Nome:** Emissão de Relatório
 
 ## Atores
