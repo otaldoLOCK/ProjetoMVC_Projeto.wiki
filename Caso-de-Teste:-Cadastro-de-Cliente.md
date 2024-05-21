@@ -1,4 +1,4 @@
-# Caso de Uso: Cadastro de Cliente
+# Caso de Teste: Cadastro de Cliente
 
 ## Objetivo
 Testar o cadastro de um novo cliente no sistema.
