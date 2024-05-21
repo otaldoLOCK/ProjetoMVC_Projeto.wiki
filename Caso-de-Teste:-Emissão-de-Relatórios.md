@@ -1,6 +1,6 @@
 ---
 
-# Caso de Uso: Emissão de Relatórios
+# Caso de Teste: Emissão de Relatórios
 
 ## Objetivo
 Testar o processo de emissão de relatórios administrativos e financeiros.
