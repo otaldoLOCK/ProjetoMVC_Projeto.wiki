@@ -1,6 +1,6 @@
 ---
 
-# Caso de Uso: Cadastro de Produto
+# Caso de Teste: Cadastro de Produto
 
 ## Objetivo
 Testar o cadastro de um novo produto no sistema.
