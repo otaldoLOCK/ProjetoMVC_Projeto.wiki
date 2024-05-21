@@ -1,38 +1,44 @@
-### Caso de Uso: Emissão de Relatórios
+# Caso de Uso: Emissão de Relatório
 
-- **Identificador:** UC005
-- **Atores:** Administrador, Operador
-- **Sumário:** Este caso de uso descreve o processo de geração de relatórios administrativos e financeiros no sistema.
-- **Complexidade:** Média
-- **Pré-Condições:** 
-  1. O administrador deve estar autenticado no sistema.
-- **Pós-Condições:** 
-  - O relatório é gerado e exibido para o administrador.
-- **Ponto de Inclusão:** UC004 - Efetuar Autenticação
-- **Ponto de Extensão:** Não há
+## Identificação
+**ID:** UC02<br>
+**Nome:** Emissão de Relatório
 
-#### Fluxo Principal
+## Atores
+- **Operador**: Usuário que gera o relatório.
+- **Sistema de Relatórios**: Sistema responsável por processar e gerar o relatório.
 
-| Passo | Descrição |
-|-------|-----------|
-| 1 | O administrador seleciona a opção de emissão de relatórios. |
-| 2 | O sistema exibe uma lista de tipos de relatórios disponíveis para geração. |
-| 3 | O administrador seleciona o tipo de relatório desejado. |
-| 4 | O administrador informa os dados para criação do relatório |
-| 5 | O sistema valida os dados informados |
-| 6 | O sistema gera o relatório conforme o tipo selecionado. |
-| 7 | O sistema exibe o relatório para o administrador. |
+## Objetivo
+Permitir que o operador gere relatórios baseados em dados específicos do sistema.
 
-#### Fluxo Alternativo
+## Pré-condições
+- O operador deve estar autenticado no sistema.
+- O operador deve ter permissão para gerar relatórios.
 
-| Passo | Descrição |
-|-------|-----------|
-| 5a | dados insuficientes |
-| 5a1 | O sistema informa dados insuficientes |
-| 5a2 | Retorna ao passo 4 do fluxo principal |
+## Pós-condições
+- O relatório é gerado e apresentado ao operador.
+- O operador pode salvar ou imprimir o relatório.
 
-#### Fluxo de Exceção
+## Fluxo Principal
+1. **O operador acessa a funcionalidade de geração de relatórios.**
+   - O sistema exibe as opções de parâmetros para a geração de relatórios.
+2. **O operador seleciona os parâmetros do relatório.**
+   - O operador escolhe os critérios e o formato do relatório (por exemplo, período de tempo, tipo de dados).
+3. **O operador envia a solicitação para gerar o relatório.**
+   - O operador clica no botão para gerar o relatório.
+4. **O sistema processa a solicitação.**
+   - O sistema coleta os dados com base nos parâmetros fornecidos.
+5. **O sistema gera o relatório.**
+   - O sistema cria o relatório no formato especificado.
+6. **O relatório é exibido ao operador.**
+   - O operador pode visualizar, salvar ou imprimir o relatório.
 
-| Exceção | Descrição |
-|---------|-----------|
-| O administrador cancela o processo | O administrador cancela a criação de relatório |
+## Fluxo Alternativo
+### Fluxo Alternativo 1: Falha na Geração do Relatório
+A1. **Erro durante a geração do relatório.**
+   - O sistema exibe uma mensagem de erro ao operador.
+   - O operador pode tentar ajustar os parâmetros e gerar o relatório novamente.
+
+## Requisitos Especiais
+- O sistema deve ser capaz de processar grandes volumes de dados sem comprometer o desempenho.
+- O relatório deve ser gerado em formatos comuns, como PDF e Excel.
