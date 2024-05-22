@@ -4,24 +4,25 @@
 - [Introdução](Introdução)
 - [Diagrama de Classes](Diagrama-de-Classes)
 - [Diagrama de Classes 2](Diagrama-de-Classes-02)
-- [Diagrama DER](Diagrama-DER-do-Projeto)
-
+- [Diagrama DER](Diagrama-DER)
 
 ## Casos de Uso
-- [Autenticação do Operador](Especificação-|-UC004---Autenticação)
-- [Emissão de Relatório](Especificação-|-UC005‐--Emissão-de---relatório)
-- [Cadastro de Cliente](Especificação-|-UC002---Cadastrar-cliente)
-- [Cadastro de Produto](Especificação-|-UC003-‐-Cadastrar Produto)
-- [Efetuação de Venda](Especificação-|-UC001---Efetuar-Venda)
+- [Especificação | UC001 Efetuar Venda](UC001-Efetuar-Venda)
+- [Especificação | UC002 Cadastrar Cliente](Casos-de-Uso/UC002-Cadastrar-Cliente)
+- [Especificação | UC003 ‐ Cadastrar Produto](Casos-de-Uso/UC003‐Cadastrar-Produto)
+- [Especificação | UC004 ‐ Autenticação](Casos-de-Uso/UC004‐Autenticação)
+- [Especificação | UC005 ‐ Emissão de Relatório](Casos-de-Uso/UC005‐Emissão-de-Relatório)
 
 ## Casos de Teste
-- [Autenticação do Operador](Caso-de-teste:-Autenticação-do-Operador)
-- [Emissão de Relatório](Caso-de-Teste:-Emissão-de-Relatórios)
-- [Cadastro de Cliente](Especificação-|-UC002-Cadastrar-cliente)
-- [Cadastro de Produto](Especificação-|-UC003-Cadastrar-Produto)
-- [Efetuação de Venda](Casos-de-Teste/Efetuação-de-Venda)
+- [Caso de Teste: Realização da Venda](Casos-de-Teste/Realização-da-Venda)
+- [Caso de Teste: Cadastro de Cliente](Casos-de-Teste/Cadastro-de-Cliente)
+- [Caso de Teste: Cadastro de Produto](Casos-de-Teste/Cadastro-de-Produto)
+- [Caso de Teste: Autenticação do Operador](Casos-de-Teste/Autenticação-do-Operador)
+- [Caso de Teste: Emissão de Relatórios](Casos-de-Teste/Emissão-de-Relatórios)
 
 ## Cenários de Teste
-- [Cadastro de Cliente](Cenários-de-Teste/Cadastro-de-Cliente)
-- [Cadastro de Produto](Cenários-de-Teste/Cadastro-de-Produto)
-- [Efetuação de Venda](Cenários-de-Teste/Efetuação-de-Venda)
+- [Cenário de Teste ‐ Realização da Venda](Cenários-de-Teste/Realização-da-Venda)
+- [Cenário de Teste ‐ Cadastro de Cliente](Cenários-de-Teste/Cadastro-de-Cliente)
+- [Cenário de Teste ‐ Cadastro de Produto](Cenários-de-Teste/Cadastro-de-Produto)
+- [Cenário de Teste ‐ Autenticação](Cenários-de-Teste/Autenticação)
+- [Cenário de Teste ‐ Emissão de Relatório](Cenários-de-Teste/Emissão-de-Relatório)
