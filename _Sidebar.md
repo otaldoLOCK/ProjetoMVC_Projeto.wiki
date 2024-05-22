@@ -4,7 +4,7 @@
 - [Introdução](Introdução)
 - [Diagrama de Classes](Diagrama-de-Classes)
 - [Diagrama de Classes 2](Diagrama-de-Classes-02)
-- [Diagrama DER](Diagrama-DER)
+- [Diagrama DER](Diagrama-DER-do-Projeto)
 
 ## Casos de Uso
 - [Especificação | UC001 Efetuar Venda](UC001-Efetuar-Venda)
