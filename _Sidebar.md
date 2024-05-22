@@ -3,10 +3,9 @@
 ## Seções Principais
 - [Introdução](Introdução)
 - [Diagrama de Classes](Diagrama-de-Classes)
-- [Diagrama de Caso de Uso](Diagrama-de-Caso-de-Uso)
-- [Diagrama de Sequência](Diagrama-de-Sequência)
-- [Diagrama de Atividades](Diagrama-de-Atividades)
-- [Diagrama de Entidade-Relacionamento](Diagrama-de-Entidade-Relacionamento)
+- [Diagrama de Classes 2](Diagrama-de-Classes-2)
+- [Diagrama DER](Diagrama-DER-do-Projeto)
+
 
 ## Casos de Uso
 - [Autenticação do Operador](Casos-de-Uso/Autenticação-do-Operador)
