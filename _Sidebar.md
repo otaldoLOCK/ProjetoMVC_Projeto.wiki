@@ -1,7 +1,6 @@
 # [Home](Home)
 
 ## Seções Principais
-- [Introdução](Introducao)
 - [Diagrama de Classes](Diagrama-de-Classes)
 - [Diagrama de Classes 2](Diagrama-de-Classes-2)
 - [Diagrama DER](Diagrama-DER)
