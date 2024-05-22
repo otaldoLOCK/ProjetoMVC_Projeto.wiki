@@ -8,7 +8,7 @@
 
 
 ## Casos de Uso
-- [Autenticação do Operador](Casos-de-Uso/Autenticação-do-Operador)
+- [Autenticação do Operador](Casos-de-Uso/Especificação-|-UC004-‐-Autenticação)
 - [Emissão de Relatório](Casos-de-Uso/Emissão-de-Relatório)
 - [Cadastro de Cliente](Casos-de-Uso/Cadastro-de-Cliente)
 - [Cadastro de Produto](Casos-de-Uso/Cadastro-de-Produto)
