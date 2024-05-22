@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## Seções Principais
+## Diagramas
 - [Diagrama de Classes](Diagrama-de-Classes)
 - [Diagrama de Classes 2](Diagrama-de-Classes-2)
 - [Diagrama DER](Diagrama-DER)
