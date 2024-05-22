@@ -14,11 +14,11 @@
 - [UC005 Emissao de Relatorio](UC005-Emissao-de-Relatorio)
 
 ## Casos de Teste
-- [Realizacao da Venda](Caso-de-Teste-Realizacao-da-Venda)
-- [Cadastro de Cliente](Caso-de-Teste-Cadastro-de-Cliente)
-- [Cadastro de Produto](Caso-de-Teste-Cadastro-de-Produto)
-- [Autenticacao do Operador](Caso-de-Teste-Autenticacao-do-Operador)
-- [Emissao de Relatorios](Caso-de-Teste-Emissao-de-Relatorios)
+- [Realizacao da Venda](Realizacao-da-Venda)
+- [Cadastro de Cliente](Cadastro-de-Cliente)
+- [Cadastro de Produto](Cadastro-de-Produto)
+- [Autenticacao do Operador](Autenticacao-do-Operador)
+- [Emissao de Relatorios](Emissao-de-Relatorios)
 
 ## Cenários de Teste
 - [Realizacao da Venda](Cenario-de-Teste-Realizacao-da-Venda)
