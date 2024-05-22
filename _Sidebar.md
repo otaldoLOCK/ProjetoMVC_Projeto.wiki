@@ -11,7 +11,7 @@
 - [Autenticação do Operador](Especificação-|-UC004---Autenticação)
 - [Emissão de Relatório](Especificação-|-UC005‐--Emissão-de---relatório)
 - [Cadastro de Cliente](Especificação-|-UC002---Cadastrar-cliente)
-- [Cadastro de Produto](Especificação-|-UC003---Cadastrar-Produto)
+- [Cadastro de Produto](Especificação-|-UC003-‐-Cadastrar Produto)
 - [Efetuação de Venda](Especificação-|-UC001---Efetuar-Venda)
 
 ## Casos de Teste
