@@ -8,18 +8,17 @@
 
 
 ## Casos de Uso
-- [Autenticação do Operador](Especificação-|-UC004-‐-Autenticação)
-- [Emissão de Relatório](Casos-de-Uso/Emissão-de-Relatório)
-- [Cadastro de Cliente](Casos-de-Uso/Cadastro-de-Cliente)
-- [Cadastro de Produto](Casos-de-Uso/Cadastro-de-Produto)
-- [Efetuação de Venda](Casos-de-Uso/Efetuação-de-Venda)
-- [Outro Caso de Uso](Casos-de-Uso/Outro-Caso-de-Uso)
+- [Autenticação do Operador](Especificação-|-UC004---Autenticação)
+- [Emissão de Relatório](Especificação-|-UC005‐--Emissão-de---relatório)
+- [Cadastro de Cliente](Especificação-|-UC002---Cadastrar-cliente)
+- [Cadastro de Produto](Especificação-|-UC003---Cadastrar-Produto)
+- [Efetuação de Venda](Especificação-|-UC001---Efetuar-Venda)
 
 ## Casos de Teste
-- [Autenticação do Operador](Casos-de-Teste/Autenticação-do-Operador)
-- [Emissão de Relatório](Casos-de-Teste/Emissão-de-Relatório)
-- [Cadastro de Cliente](Casos-de-Teste/Cadastro-de-Cliente)
-- [Cadastro de Produto](Casos-de-Teste/Cadastro-de-Produto)
+- [Autenticação do Operador](Caso-de-teste:-Autenticação-do-Operador)
+- [Emissão de Relatório](Caso-de-Teste:-Emissão-de-Relatórios)
+- [Cadastro de Cliente](Especificação-|-UC002-Cadastrar-cliente)
+- [Cadastro de Produto](Especificação-|-UC003-Cadastrar-Produto)
 - [Efetuação de Venda](Casos-de-Teste/Efetuação-de-Venda)
 
 ## Cenários de Teste
