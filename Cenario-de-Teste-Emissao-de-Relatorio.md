@@ -1,4 +1,3 @@
-```markdown
 ### Cenário de Teste: Emissão de Relatório
 
 #### Objetivo
